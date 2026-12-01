@@ -197,8 +197,8 @@ if (project && root) {
   root.innerHTML = `
     <div class="project-shell">
       <nav class="project-nav" aria-label="Project navigation">
-        <a href="../../#work">← VIDA BENEDEK / SELECTED WORK</a>
-        <a href="${project.youtube}" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE ↗</a>
+        <a href="../../#work">VIDA BENEDEK / SELECTED WORK</a>
+        <a href="${project.youtube}" target="_blank" rel="noopener noreferrer">WATCH ON YOUTUBE</a>
       </nav>
       <main>
         <header class="project-hero">
@@ -225,8 +225,8 @@ if (project && root) {
         </header>
       </main>
       <footer class="project-footer">
-        <a href="../../#work">← ALL WORK</a>
-        <a class="project-next" href="../${project.next[0]}/"><span>NEXT PROJECT</span><strong>${project.next[1]} →</strong></a>
+        <a href="../../#work">ALL WORK</a>
+        <a class="project-next" href="../${project.next[0]}/"><span>NEXT PROJECT</span><strong>${project.next[1]}</strong></a>
       </footer>
     </div>`;
 }

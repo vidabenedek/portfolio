@@ -18,7 +18,7 @@
 
 :root {
   --red: #fd1c03;
-  --red-soft: rgba(253, 28, 3, 0.68);
+  --red-soft: rgba(253, 28, 3, 0.94);
   --line: rgba(253, 28, 3, 0.24);
   --black: #030509;
   --surface: rgba(7, 9, 13, 0.86);
@@ -82,7 +82,7 @@ img {
   min-height: 44px;
   display: inline-flex;
   align-items: center;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   letter-spacing: 0.14em;
 }
 
@@ -273,7 +273,7 @@ img {
 
   .project-nav a {
     min-width: 0;
-    font-size: clamp(0.6rem, 2.6vw, 0.7rem);
+    font-size: clamp(0.75rem, 2.8vw, 0.875rem);
     line-height: 1.2;
     letter-spacing: 0.08em;
   }
@@ -352,7 +352,7 @@ img {
   }
 
   .project-nav a {
-    font-size: 0.58rem;
+    font-size: 0.75rem;
     letter-spacing: 0.055em;
   }
 
